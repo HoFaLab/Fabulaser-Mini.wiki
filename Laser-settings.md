@@ -10,4 +10,4 @@ Notation: power/speed in percent
 ### Plexiglass / PMMA
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
-| PMMA     | 3mm       | 100/2,5 | 13/10   | 15/30   |            | Flo        |10.12.2021| pre-setting by [fab-machines](https://github.com/fab-machines) |
+| PMMA     | 3mm       | 100/1,4 |         | 15/30   |            | Flo        |10.12.2021| Cutting speed possibly on the low side. |
