@@ -15,5 +15,6 @@ Notation: power/speed in percent
 ### Cardboard
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
-| corrugated<br>cardboard | 1,7mm     | 100/30  |         | 12/50   |            | HH         |10.12.2021| Didn't cut trough at fast straight lines, consider slower speed! <br>White cb engraved in perfectly brownish color, not burned
+| corrugated<br>cardboard | 1,7mm | 100/30 | | 12/50 |            | HH         |10.12.2021| Didn't cut trough at fast straight lines, consider slower speed! <br>White cb engraved in perfectly brownish color, not burned |
+| currugated<br>cardboard | 1,7mm | 30/6 | | |       |            | Flo        |10.12.2021| Just barely cut through. Some fibers still remained, but easy to break out.|
 
