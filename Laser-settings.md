@@ -16,4 +16,4 @@ Notation: power/speed in percent
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
 | corrugated | 1,7mm     | 100/10  |         | 10/40   |            | HH         |10.12.2021| Didn't cut trough at fast straight lines.    |
-| cardboard |           |         |         |         |            |            |          | Engrave perfectly brownish color, not burned |
+ cardboard |           |         |         |         |            |            |          | Engrave perfectly brownish color, not burned |
