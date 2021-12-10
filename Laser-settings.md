@@ -11,3 +11,10 @@ Notation: power/speed in percent
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
 | PMMA     | 3mm       | 100/1,4 |         | 15/30   |            | Flo        |10.12.2021| Cutting speed possibly on the low side. |
+
+### Cardboard
+| Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
+|corrugated| 1,7mm     | 100/10  |         | 10/40   |            | HH         |10.12.2021| Didn't cut trough at fast straight lines.    |
+| cardboard|           |         |         |         |            |            |          | Engrave perfectly brownish color, not burned |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
