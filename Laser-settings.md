@@ -7,10 +7,15 @@ Notation: power/speed in percent
 | Poplar   | 4mm       | 100/2,5 | 13/10   | 15/30   |            | Flo        |10.12.2021| pre-setting by [fab-machines](https://github.com/fab-machines) |
 | Poplar   | 6mm       | 100/2   | 13/10   | 15/30   |            | Flo        |10.12.2021| pre-setting by [fab-machines](https://github.com/fab-machines) |
 
+### MDF
+| Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
+| MDF "kraftplex"| 1,5mm | 100/4,7 |       |         |            | Weja       |21.12.2021|          |
+
 ### Plexiglass / PMMA
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
-| PMMA black| 3mm       | 100/1,4 |         | 15/30  |            | Flo        |10.12.2021| Cutting speed possibly on the low side. [[/images/PMMA-black-3mm-cut-engraved.jpeg]]|
+| PMMA Plexiglass black| 3mm       | 100/1,4 |         | 15/30  |            | Flo        |10.12.2021| Cutting speed possibly on the low side. [[/images/PMMA-black-3mm-cut-engraved.jpeg]]|
 | PMMA clear| 6mm       | 100/0,8 |  13/10 |         |            | Weja       |14.12.2021| Very clean result for cutting and marking|
 
 ### Cardboard
