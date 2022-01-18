@@ -6,6 +6,7 @@ Notation: power/speed in percent
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
 | Poplar   | 4mm       | 100/2,5 | 13/10   | 15/30   |            | Flo        |10.12.2021| pre-setting by [fab-machines](https://github.com/fab-machines) |
 | Poplar   | 6mm       | 100/2   | 13/10   | 15/30   |            | Flo        |10.12.2021| pre-setting by [fab-machines](https://github.com/fab-machines) |
+| Poplar   | 10mm      | 100/1,2 |         |         |            | Flo        |18.01.2022| good results, 1.3 left a few fibers |
 
 ### MDF
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
