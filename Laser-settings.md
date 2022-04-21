@@ -28,6 +28,6 @@ Notation: power/speed in percent
 ### Tile (glazed)
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
-| Brown clay |          |         |         | See pic |            | HH/Flo     |15.03.2021| Colored with whiteboard marker. Glaze was **not** completely removed. ![photo_2022-04-21_19-45-25](https://user-images.githubusercontent.com/49443046/164519993-bc31664e-a105-4dff-93d0-e6acf7289d61.jpg) |
+| Brown clay |          |         |         | 45/42,8<BR>Multible times<BR>See pic |            | HH/Flo     |15.03.2021| Colored with whiteboard marker. Glaze was **not** completely removed. ![photo_2022-04-21_19-45-25](https://user-images.githubusercontent.com/49443046/164519993-bc31664e-a105-4dff-93d0-e6acf7289d61.jpg) |
 | Gray clay |         |         |         | See pic |            | HH/Flo     |15.03.2021| Glaze was **mostly** removed. ![photo_2022-04-21_19-58-34](https://user-images.githubusercontent.com/49443046/164522055-13bd2b41-5877-4627-bc71-c406f48259ae.jpg) Same tile colored with whiteboard marker. ![photo_2022-04-21_19-59-18](https://user-images.githubusercontent.com/49443046/164522282-a7338eea-576d-4117-aad0-9dfa7a683384.jpg) |
 
