@@ -1,4 +1,4 @@
-Laser settings in VisiCut for different materials
+Laser settings in VisiCut for different materials  
 Notation: power/speed in percent
 
 ### Plywood (Sperrholz)
@@ -24,4 +24,10 @@ Notation: power/speed in percent
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
 | corrugated<br>cardboard<br>(Wellpappe) | 1,7mm | 100/30 | | 12/50 | | HH         |10.12.2021| Didn't cut through at fast straight lines, consider slower speed! <br>White cb engraved in perfectly brownish color, not burned |
 | currugated<br>cardboard | 1,7mm | 30/6 | |         |            | Flo        |10.12.2021| Just barely cut through. Some fibers still remained, but easy to break out.|
+
+### Tile (glazed)
+| Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
+| Gray clay |          |         |         | See pic |            | HH/Flo     |15.03.2021|          |
+| Brown clay |         |         |         | See pic |            | HH/Flo     |15.03.2021|          |
 
