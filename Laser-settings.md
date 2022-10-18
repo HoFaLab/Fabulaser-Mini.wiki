@@ -31,3 +31,7 @@ Notation: power/speed in percent
 | Brown clay |          |         |         | 45/42,8<BR>Multible passes<BR>See pic |            | HH/Flo     |15.03.2021| Colored with whiteboard marker. Glaze was **not** completely removed. ![photo_2022-04-21_19-45-25](https://user-images.githubusercontent.com/49443046/164519993-bc31664e-a105-4dff-93d0-e6acf7289d61.jpg) |
 | Gray clay |         |         |         | See pic |            | HH/Flo     |15.03.2021| Glaze was **mostly** removed. ![photo_2022-04-21_19-58-34](https://user-images.githubusercontent.com/49443046/164522055-13bd2b41-5877-4627-bc71-c406f48259ae.jpg) Same tile colored with whiteboard marker. ![photo_2022-04-21_19-59-18](https://user-images.githubusercontent.com/49443046/164522282-a7338eea-576d-4117-aad0-9dfa7a683384.jpg) |
 
+### PU-Foam
+| Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
+| PU foam |    30mm    |  100/4  |         |         |            | Flo        |18.10.2022| This setting leaves a tiny bit, which can easily tear away. Some residue left 1cm below surface and lower. ![photo_5366342189749224120_y](https://user-images.githubusercontent.com/35426311/196548346-221bbe5d-2a90-46a8-adc7-d08603e22054.jpg) |
