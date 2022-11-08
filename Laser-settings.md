@@ -35,3 +35,8 @@ Notation: power/speed in percent
 | Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
 |----------|-----------|---------|---------|---------|------------|------------|----------|----------|
 | terrapur® |    30mm    |  100/4  |         |         |            | Flo        |18.10.2022| This setting leaves a tiny bit, which can easily tear away. Some residue left 1cm below surface and lower. ![photo_5366342189749224120_y](https://user-images.githubusercontent.com/35426311/196548346-221bbe5d-2a90-46a8-adc7-d08603e22054.jpg) |
+
+### Laminating pouch (PET)
+| Material | Thickness | Cut     | Mark    | Engrave | 3D Engrave | User       | Date     | Comments |
+|----------|-----------|---------|---------|---------|------------|------------|----------|----------|
+| laminating pouch | 80 µm | 45/15 |       |         |            | Flo        |08.11.2022|          |
